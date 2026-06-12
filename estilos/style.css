@@ -1,0 +1,151 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  header, footer{
+    background-color: #2ea6bb;
+    color: white;
+    padding: 1em;
+  }
+  
+  
+  nav ul.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #3c9eaf;
+  }
+  
+  nav ul.menu-list > li {
+    position: relative;
+    margin-right: 15px;
+  }
+  
+  nav ul.menu-list a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+  }
+  
+  nav ul.menu-list a:hover {
+    background-color: #2b7e8c;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #3c9eaf;
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+    z-index: 1000;
+  }
+  
+  .dropdown-content li {
+    padding: 5px;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 767px) {
+    nav ul.menu-list {
+      flex-direction: column;
+    }
+  
+    nav ul.menu-list > li {
+      margin: 0;
+    }
+  
+    .dropdown-content {
+      position: static;
+    }
+  
+    .dropdown:hover .dropdown-content {
+      display: none;
+    }
+  
+    .dropdown.open .dropdown-content {
+      display: block;
+    }
+  }
+  
+  
+  main{
+    padding: 1em;
+  }
+  code {
+    background-color: #f4f4f4;
+    padding: 5px;
+    border-radius: 5px;
+    font-family: monospace;
+  }
+  .imagem-destaque img {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+  .conteudo {
+    margin-top: 30px;
+  }
+  form{
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  form label{
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  form input, form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+  form button{
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #196f7e;
+    color: white;
+    cursor: pointer;
+  }
+  form button:hover{
+    background-color: #555;
+  }
+  #resultado{
+    display: none;
+    margin-top: 30px;
+    background-color: #e8f4ff;
+    padding: 15px;
+    border-left: 4px solid #2196F3;
+    border-radius: 5px;
+  }
+  @media (max-width: 767px){
+    /* nav ul.menu > li{
+      display: block;
+      margin-bottom: 10px;
+    } */
+  }
+  @media (min-width: 992px){
+    main{
+      max-width: 960px;
+      margin: auto;
+    }
+  }  

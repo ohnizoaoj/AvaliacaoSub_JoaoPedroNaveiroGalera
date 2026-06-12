@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato</title>
+  <link rel="stylesheet" href="../estilos/style.css" />
+  <link rel="stylesheet" href="../estilos/logo.css">
+  <script defer src="../scripts/index.js"></script>
+  <link rel="icon" type="image/x-icon" href="../midia/conectividade.ico">
+</head>
+<body>
+  <header>
+    <h1>Contato</h1>
+    <figure>
+        <img src="../midia/logotipo.png" alt="Logotipo da empresa" />
+        <figcaption>NexusConectividade</figcaption>
+    </figure>
+    <nav class="menu">
+      <ul class="menu-list">
+        <li><a href="../index.html">Início</a></li>
+        <li class="dropdown">
+          <a href="#">Sobre</a>
+          <ul class="dropdown-content">
+            <li><a href="sobre.html">Quem sou</a></li>
+          </ul>
+        </li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <form id="formulario">
+      <label>Nome: <input type="text" id="name" name="nome" required /></label><br>
+      <label>Email: <input type="email" id="email" name="email" required /></label><br>
+      <label>Telefone: <input type="number" id="phone" name="telefone" /></label><br>
+      <label>Endereço: <input type="text" id="addres" name="endereço" required /></label><br>
+      <label>Data de Nascimento: <input type="date" id="birthDate" name="data" /></label><br>
+      <label>Onde nos conhecemos? 
+        <select id="origin" name="origem" required>
+          <option value="" disabled selected>Selecione uma opção</option>
+          <option value="Amigos">Amigos</option>
+          <option value="Redes Sociais">Redes Sociais</option>
+          <option value="Outros">Outros</option>
+        </select>
+      </label><br>
+      <label>Mensagem: <textarea id="message" name="mensagem"></textarea></label><br>
+      <button type="submit">Enviar</button>
+      <button type="show">Exibir Dados</button>
+    </form>
+    <section id="resultado"></section>
+  </main>
+  <footer>
+    <p>&copy; 2026 NexusConectividade Blog. Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
