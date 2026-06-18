@@ -1,177 +1,200 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog corporativo NexusConectividade</title>
-  <link rel="stylesheet" href="estilos/style.css" />
-  <link rel="stylesheet" href="estilos/logo.css">
-  <link rel="icon" type="image/x-icon" href="midia/conectividade.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Source Code Games</title>
+
+    <link rel="stylesheet" href="estilos/layout.css">
 </head>
+
 <body>
+
     <header>
-        <h1>Bem-vindo ao Blog Corporativo da NexusConectividade!</h1>
-        <figure>
-            <img src="midia/logotipo.png" alt="Logotipo da empresa" />
-            <figcaption>NexusConectividade</figcaption>
-        </figure>
-        <nav class="menu">
-          <ul class="menu-list">
-            <li><a href="index.html">Início</a></li>
-            <li class="dropdown">
-              <a href="#">Sobre</a>
-              <ul class="dropdown-content">
-                <li><a href="paginas/sobre.html">Quem somos nós</a></li>
-              </ul>
-            </li>
-            <li><a href="paginas/contato.html">Contato</a></li>
-          </ul>
-        </nav>
-      </header>
-  <main>
-    <section>
-      <h1>NEXUSCONECTIVIDADE. SA</h1>
-      <h2>Apresentação</h2>
-      <p>Olá! Seja muito bem-vindo à NexusConectividade.<br>
 
-        Nós não criamos apenas redes; nós construímos as pontes invisíveis que unem o seu negócio ao futuro. Em um mundo onde estar off-line significa estar fora do jogo, a Nexus age como o sistema nervoso da sua empresa, garantindo que dados, ideias e pessoas circulem na velocidade do pensamento.<br>
-        
-        Seja através de infraestruturas que desafiam a latência ou de soluções inteligentes que fazem seus dispositivos conversarem entre si como velhos amigos, nosso objetivo é um só: garantir que a sua única preocupação seja crescer. O resto? Deixa que a gente conecta.<br>
-        
-        NexusConectividade: Onde o seu potencial se liga à realidade.
-      </p>
-    </section>
-    <section class="conteudo">
-        <h2>Temas Principais</h2>
-        <ol type="I">
-            <li>O Sistema Nervoso Digital (Infraestrutura e Performance)</li>
-            <li>Pontes para a Inovação (IoT, Automação e Tendências)</li>
-            <li>Conexões Blindadas (Cibersegurança e Estabilidade)</li>
-        </ol>
-    </section>
-  <section class="content">
-    <article>
-      <h2>O Sistema Nervoso Digital (Infraestrutura e Performance)</h2>
-      <p>
-        Sabe aquele segundo a mais que o seu sistema demora para processar uma venda, ou aquela chamada de vídeo que trava bem na hora de fechar um contrato? Na era digital, tempo não é apenas dinheiro; é reputação. Uma infraestrutura de rede instável funciona como um gargalo invisível, drenando a produtividade da sua equipe e paciência dos seus clientes. Descubra como transformar a conectividade do seu negócio em um sistema nervoso ágil, onde a informação circula em tempo real e os atrasos deixam de ser um obstáculo para o seu crescimento.
-      </p>
-    </article>
-    <br><br>
-    <article>
-      <h2>Pontes para a Inovação</h2>
-      <p>
-        O futuro da automação já não está mais nos filmes de ficção científica — ele acontece agora, dentro dos escritórios e indústrias mais eficientes do mercado. Quando sensores, computadores e sistemas operacionais começam a "conversar" entre si de forma inteligente, processos manuais desaparecem e a margem de erro despenca. Entenda como a Internet das Coisas (IoT) pode integrar todas as pontas da sua operação, transformando dados isolados em decisões estratégicas automáticas.
-      </p>
-    </article>
-    <br><br>
-    <article>
-      <h2>Conexões Blindadas</h2>
-      <p>Estar hiperconectado abre as portas do mundo para a sua empresa, mas também exige atenção redobrada sobre quem tenta entrar por elas. Uma rede veloz só é verdadeiramente eficiente se for blindada contra ameaças cibernéticas. Proteger informações confidenciais de clientes e dados estratégicos do negócio não é mais um diferencial, é um requisito de sobrevivência. Conheça as melhores práticas para desenhar uma arquitetura de rede que une o máximo de performance com barreiras de segurança intransponíveis.</p>
-    </article>
-  </section>
-  </main>
-  <style>
-    /* TODO O CSS ABAIXO FOI DIRECIONADO APENAS AO ASIDE E SEUS FILHOS.
-       NÃO MEXE NO BODY, NO MAIN OU NO RESTO DO SITE.
-    */
+        <h1>
+            <img src="midias/logo.png"
+                 alt="Logo SourceCodeGames"
+                 class="logo">
 
-    aside {
-        background-color: #ffffff;
-        padding: 20px;
-        border-radius: 8px;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        max-width: 300px; /* Define uma largura máxima para a barra lateral */
-        font-family: Arial, sans-serif; /* Garante a fonte apenas no aside */
-        color: #333;
-    }
+            Source Code Games
+        </h1>
 
-    /* Alvo: Apenas as seções que estão DENTRO do aside */
-    aside section {
-        margin-bottom: 25px;
-    }
+        <nav>
 
-    aside section:last-child {
-        margin-bottom: 0;
-    }
-
-    /* Alvo: Apenas os títulos do aside */
-    aside h3 {
-        font-size: 18px;
-        border-bottom: 2px solid #007bff;
-        padding-bottom: 8px;
-        margin-bottom: 12px;
-        color: #007bff;
-    }
-
-    /* Alvo: Apenas o article de perfil dentro do aside */
-    aside article {
-        text-align: center;
-    }
-
-    aside article img {
-        width: 80px;
-        height: 80px;
-        border-radius: 50%;
-        margin-bottom: 10px;
-        object-fit: cover;
-    }
-
-    aside article p {
-        font-size: 14px;
-        color: #666;
-        line-height: 1.4;
-    }
-
-    /* Alvo: Menu de navegação exclusivo do aside */
-    aside nav ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    aside nav li {
-        margin-bottom: 8px;
-    }
-
-    aside nav a {
-        color: #333;
-        text-decoration: none;
-        font-size: 15px;
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        transition: color 0.2s;
-    }
-
-    aside nav a:hover {
-        color: #007bff;
-    }
-</style>
-
-<aside>
-    
-    <section>
-        <h3>Sobre o Autor</h3>
-        <article>
-            <p>Desenvolvedor focado em tecnologias web e apaixonado por interfaces semânticas e limpas.</p>
-        </article>
-    </section>
-
-    <section>
-        <h3>Categorias</h3>
-        <nav aria-label="Categorias do Blog">
             <ul>
-                <li><a href="#"><i class="fas fa-code"></i> Desenvolvimento</a></li>
-                <li><a href="#"><i class="fas fa-paint-brush"></i> Design</a></li>
-                <li><a href="#"><i class="fas fa-laptop"></i> Tecnologia</a></li>
-                <li><a href="#"><i class="fas fa-book"></i> Tutoriais</a></li>
+
+                <li>
+                    <a href="index.html">Início</a>
+                </li>
+
+                <li>
+                    <a href="#">Linguagens <small>&gt;</small></a>
+                    
+                    <ul>
+                        <li>
+                            <a href="paginas/c++.html">C++</a>
+                        </li>
+                        <li>
+                            <a href="paginas/csharp.html">C#(C-Sharp)</a>
+                        </li>
+                        <li>
+                            <a href="paginas/java.html">Java</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="paginas/feedback.html">Feedback</a>
+                </li>
+
             </ul>
+
         </nav>
+
+    </header>
+
+    <section class="layout">
+
+        <aside>
+
+            <h2>Linguagens abordadas:</h2>
+
+            <nav>
+
+                <ul style="list-style-type: circle;">
+
+                    <li>
+                        <a href="#">
+                            C++
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            C#
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                           Java
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </aside>
+
+        <main>
+
+    <h1 class="section-title">Source Code Games</h1>
+
+    <img src="midias/logo.png" alt="Logo Source Code Games"  style="width: 5%";>
+
+    <p>
+     Neste blog, serão apresentados jogos eletrônicos famosos e as respectivas linguagens em que eles foram feitos. Serão abordadas as linguagens: C++, C#(C-Charp) e Java.
+    </p>
+    
+
+           <section>
+
+            <article>
+
+                <h2>C++</h2>
+            
+           <figure class="card-linguagem">
+
+           <img src="midias/c++.png" alt="C++" style="width: 5%";>
+   
+            <figcaption>
+                 C++
+             </figcaption>
+
+           </figure>
+
+                <p>
+                   É uma linguagem extremamente rápida e poderosa, muito utilizada na criação de jogos de grande porte (AAA), sistemas operacionais e softwares que exigem o máximo de desempenho do computador. Ela dá ao programador um controle total sobre o hardware, mas é mais complexa de aprender.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h2>C#(C-Charp)</h2>
+
+            <figure>
+
+                <img src="midias/csharp.png"
+                     alt="C-Sharp">
+
+                <figcaption>
+                  C-sharp
+                </figcaption>
+
+            </figure>
+
+                <p>
+                    Criada pela Microsoft, é uma linguagem moderna, poderosa e muito mais rápida que o Python. Ela é o equilíbrio perfeito entre a facilidade de leitura e o alto desempenho. No mundo dos games, o C# é a linguagem mais popular do mercado por ser o motor que alimenta a Unity, a ferramenta utilizada para criar gigantes como Hollow Knight, Cuphead e Genshin Impact.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h2>Java</h2>
+
+            <figure>
+
+                <img src="midias/java.png"
+                     alt="Java">
+
+                <figcaption>
+                  Java 
+                </figcaption>
+
+            </figure>
+
+                <p>É uma linguagem famosa pelo lema "escreva uma vez, rode em qualquer lugar", pois funciona em praticamente qualquer dispositivo (computadores, celulares Android e até eletrodomésticos). É muito utilizada no mercado corporativo e em grandes sistemas de bancos. No mundo dos games, ficou eternizada por ser a linguagem original de Minecraft.</p>
+
+            </article>
+
+        </main>
+
     </section>
 
-</aside>
-<footer>
-    <p>&copy; 2026 NexusConectividade Blog. Todos os direitos reservados.</p>
-</footer>
+    <footer>
+
+        <p>
+            © 2026 Source Code Games.
+            Todos os direitos reservados.
+        </p>
+
+        <p>
+
+            <a href="#">
+                Facebook
+            </a>
+
+            |
+
+            <a href="#">
+                Instagram
+            </a>
+
+            |
+
+            <a href="#">
+                LinkedIn
+            </a>
+
+        </p>
+
+    </footer>
+
 </body>
+
 </html>

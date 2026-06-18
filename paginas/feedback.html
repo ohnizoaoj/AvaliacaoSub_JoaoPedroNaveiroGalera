@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="../estilos/layout.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>
+            <img src="../midias/logo.png" alt="Logo SourceCodeGames" class="logo">
+            Source Code Games
+        </h1>
+      <nav>
+
+            <ul>
+
+                <li>
+                    <a href="../index.html">Início</a>
+                </li>
+
+                <li>
+                    <a href="#">Linguagens <small>&gt;</small></a>
+                    
+                    <ul>
+                        <li>
+                            <a href="../paginas/c++.html">C++</a>
+                        </li>
+                        <li>
+                            <a href="../paginas/csharp.html">C#(C-Sharp)</a>
+                        </li>
+                        <li>
+                            <a href="../paginas/java.html">Java</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="../paginas/feedback.html">Feedback</a>
+                </li>
+
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Feedback</h2>
+            <p>Preencha o formulário abaixo para nos dar um feedback.</p>
+        </section>
+
+        <section>
+            <form id="meuFormulario">
+                <label for="nome">Nome*</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">Email*</label>
+                <input type="type" id="email" placeholder="Digite seu email" required>
+
+                <label for="origem">Onde nos conheceu?</label>
+                <select id="origem">
+                    <option value="">Selecione</option>
+                    <option value="Google">Google</option>
+                    <option value="Instagram">Instagram</option>
+                    <option value="Facebook">Facebook</option>
+                    <option value="Indicação de Amigos">Indicação de Amigos</option>
+                    <option value="LinkedIn">LinkedIn</option>
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+                <label>
+                    <input type="checkbox" id="novidades">
+                    Desejo receber novidades e promoções
+                </label>
+
+                <button type="button" id="btnExibir" onclick="mostrarDados()">Exibir Dados</button>
+                <button type="button" id="btnLimpar" onclick="limparDados()">Limpar Dados</button>
+            </form>
+        </section>
+
+        <section id="saida">
+            <h2>Dados Informados</h2>
+            <p id="status-dados">Os dados preenchidos aparecerão aqui.</p>
+            
+            <article id="container-envio" style="display: none;">
+                <p id="conteudo-dados"></p>
+                <button type="button" id="btnEnviar" onclick="enviarFormulario()">Enviar Feedback</button>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Source Code Games . Todos os direitos reservados.</p>
+        <p>
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+
+    <script src="../javascript/feedback.js"></script>
+</body>
+</html>
